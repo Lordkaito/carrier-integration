@@ -1,0 +1,13 @@
+{
+  "token_type": "Bearer",
+  "issued_at": "1711929600000",
+  "client_id": "test_client_id",
+  "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.test_access_token",
+  "expires_in": "3600",
+  "status": "approved",
+  "scope": "read",
+  "sub": "test_client_id",
+  "lastUpdatedTime": "1711929600000",
+  "refresh_count": "0",
+  "refresh_token_expires_in": "518400"
+}

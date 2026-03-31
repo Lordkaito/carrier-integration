@@ -1,0 +1,144 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "TransactionReference": {
+        "CustomerContext": "carrier-integration-rate-request"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": {
+          "Code": "03",
+          "Description": ""
+        },
+        "RatedPackage": [
+          {
+            "Weight": "5.0",
+            "BillingWeight": {
+              "UnitOfMeasurement": { "Code": "LBS", "Description": "Pounds" },
+              "Weight": "5.0"
+            },
+            "SimpleRate": { "Code": "XS" },
+            "TotalCharges": {
+              "CurrencyCode": "USD",
+              "MonetaryValue": "24.17"
+            }
+          }
+        ],
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "24.17"
+        },
+        "TimeInTransit": {
+          "PickupDate": "20240415",
+          "PackageBillType": "02",
+          "AutoDutyCode": "01",
+          "Disclaimer": "...",
+          "ServiceSummary": {
+            "Service": {
+              "Description": "UPS Ground"
+            },
+            "EstimatedArrival": {
+              "Arrival": {
+                "Date": "20240418",
+                "Time": "235900"
+              },
+              "Pickup": {
+                "Date": "20240415",
+                "Time": "180000"
+              },
+              "BusinessDaysInTransit": "3",
+              "DayOfWeek": "THU",
+              "CustomerCenterCutoff": "200000",
+              "DelayCount": "0",
+              "HolidayCount": "0",
+              "RestDays": "0",
+              "TotalTransitDays": "3"
+            },
+            "SaturdayDelivery": "0"
+          }
+        }
+      },
+      {
+        "Service": {
+          "Code": "02",
+          "Description": ""
+        },
+        "RatedPackage": [
+          {
+            "TotalCharges": {
+              "CurrencyCode": "USD",
+              "MonetaryValue": "58.43"
+            }
+          }
+        ],
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "58.43"
+        },
+        "TimeInTransit": {
+          "ServiceSummary": {
+            "Service": {
+              "Description": "UPS 2nd Day Air"
+            },
+            "EstimatedArrival": {
+              "Arrival": {
+                "Date": "20240417",
+                "Time": "235900"
+              },
+              "Pickup": {
+                "Date": "20240415",
+                "Time": "180000"
+              },
+              "BusinessDaysInTransit": "2",
+              "DayOfWeek": "WED"
+            },
+            "SaturdayDelivery": "0"
+          }
+        }
+      },
+      {
+        "Service": {
+          "Code": "01",
+          "Description": ""
+        },
+        "RatedPackage": [
+          {
+            "TotalCharges": {
+              "CurrencyCode": "USD",
+              "MonetaryValue": "112.85"
+            }
+          }
+        ],
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "112.85"
+        },
+        "TimeInTransit": {
+          "ServiceSummary": {
+            "Service": {
+              "Description": "UPS Next Day Air"
+            },
+            "EstimatedArrival": {
+              "Arrival": {
+                "Date": "20240416",
+                "Time": "235900"
+              },
+              "Pickup": {
+                "Date": "20240415",
+                "Time": "180000"
+              },
+              "BusinessDaysInTransit": "1",
+              "DayOfWeek": "TUE"
+            },
+            "SaturdayDelivery": "0"
+          }
+        }
+      }
+    ]
+  }
+}

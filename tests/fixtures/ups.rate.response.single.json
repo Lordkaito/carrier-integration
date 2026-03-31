@@ -1,0 +1,45 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "TransactionReference": {
+        "CustomerContext": "carrier-integration-rate-request"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": {
+          "Code": "03",
+          "Description": ""
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "24.17"
+        },
+        "TimeInTransit": {
+          "ServiceSummary": {
+            "Service": {
+              "Description": "UPS Ground"
+            },
+            "EstimatedArrival": {
+              "Arrival": {
+                "Date": "20240418",
+                "Time": "235900"
+              },
+              "Pickup": {
+                "Date": "20240415",
+                "Time": "180000"
+              },
+              "BusinessDaysInTransit": "3",
+              "DayOfWeek": "THU"
+            },
+            "SaturdayDelivery": "0"
+          }
+        }
+      }
+    ]
+  }
+}
